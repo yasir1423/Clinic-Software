@@ -1,0 +1,28 @@
+<RCC>
+  <qresource>
+    <file>images/vecteezy_an-open-eye-icon-isolated_55810413.png</file>
+    <file>images/vecteezy_eye-3d-rendering-icon-illustration_28203822.png</file>
+    <file>images/Basic_Ui_(9).jpg</file>
+    <file>images/delete.png</file>
+    <file>images/user-logout.png</file>
+    <file>images/add student.png</file>
+    <file>images/card-payment_9475594.png</file>
+    <file>images/card-payment_9475924.png</file>
+    <file>images/clinical.png</file>
+    <file>images/doctor.png</file>
+    <file>images/examination.png</file>
+    <file>images/hospital.png</file>
+    <file>images/hospitalisation.png</file>
+    <file>images/medical.png</file>
+    <file>images/medical-team.png</file>
+    <file>images/menu (2).png</file>
+    <file>images/menu-bar.png</file>
+    <file>images/online-appointment.png</file>
+    <file>images/plus (1).png</file>
+    <file>images/remove (1).png</file>
+    <file>images/remove-user.png</file>
+    <file>images/search (1).png</file>
+    <file>images/search.png</file>
+    <file>images/settings.png</file>
+  </qresource>
+</RCC>
